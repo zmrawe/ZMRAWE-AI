@@ -1,0 +1,6 @@
+{
+  "name": "ZMRAWE Ai",
+  "description": "تطبيق محادثات ذكاء اصطناعي ذكي وسهل الاستخدام يدعم اللغة العربية ومبني على نماذج Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

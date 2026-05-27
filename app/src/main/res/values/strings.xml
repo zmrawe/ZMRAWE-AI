@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ZMRAWE Ai</string>
+    <string name="chat_hint">اكتب رسالتك لـ ZMRAWE Ai...</string>
+    <string name="send">إرسال</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="clear_chat">مسح المحادثة</string>
+    <string name="no_chats">لا توجد محادثات بعد. ابدأ محادثة جديدة الآن! ✨</string>
+    <string name="delete">حذف</string>
+    <string name="loading">جاري التفكير والكتابة...</string>
+    <string name="error_occurred">حدث خطأ في الاتصال بنموذج Gemini. يرجى التحقق من الشبكة والمحاولة مجدداً.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="welcome_title">أهلاً بك في ZMRAWE Ai</string>
+    <string name="welcome_subtitle">مساعدك الشخصي الذكي المدعوم بنموذج Gemini 3.5. كيف يمكنني مساعدتك اليوم بشكل أفضل؟</string>
+    <string name="security_warning_title">تنبيه الأمان</string>
+    <string name="copied_to_clipboard">تم نسخ النص إلى الحافظة</string>
+</resources>
